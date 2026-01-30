@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KFC | Order KFC Chicken Online and Find Restaurants</title>
+    <link rel="stylesheet" href="./KFC.css">
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6hjrjjHXUX-WJqbGcwM9XjLMYfEv8pJrKnw&s">
+
+</head>
+
+<body>
+    <!-- start, kfc, sign in and cart -->
+    <div class="div1">
+        <main class="kfc">KFC
+            <a href="" class="Menu">Menu</a>
+            <a href="" class="Deals">Deals</a>
+        </main>
+        <a href="" class="signin">Sign in</a>
+        <img src="https://images.ctfassets.net/wtodlh47qxpt/6bJdGLRkksNvWP4LI9ZiFF/cb89d6393492fd093e0f99980abfa39e/Account_Icon.svg?h=36&w=36&fm=webp&fit=fill"
+            alt="" class="sign">
+        <main>
+            <a href="">
+                <img src="data:image/png;base64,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"
+                    class="cart" alt="">
+            </a>
+        </main>
+    </div>
+
+    <div class="div2">
+        <h2>LET'S ORDER FOR DELIVERY, PICK UP, OR DINE-IN</h2>
+        <a href="">
+            <button class="button">Start Order</button>
+        </a>
+    </div>
+    <!-- end, kfc, sign in and cart -->
+
+    <!-- start, big pic and four small pics -->
+    <div class="imgs">
+        <h1 class="browse-text">BROWSE MENU CATEGORIES</h1>
+
+        <section class="secimg1">
+            <a href="">
+                <img src="https://images.ctfassets.net/wtodlh47qxpt/wAKmOMcpTm0yfspLrl20B/a49799960b22ba96b733f54971d96825/KFC-category-EPIC-Bucket-1_All-in-one-bucket-delivery_-28th-JAN_1.jpg?fm=webp&fit=fill"
+                    alt="" class="img1">
+            </a>
+            <section class="text1">EPIC BUCKET OF THE DAY</section>
+        </section>
+        <div class="col">
+            <main class="smallimg1">
+                <section class="secimg2">
+                    <a href="">
+                        <img src="https://images.ctfassets.net/wtodlh47qxpt/4AcPJzGNNxfXiF1rWvlydj/2a8548a717ff678fbfb0d881b7367ba8/KFC-Gold-Burger-White-Category-23MAY_4.jpg?fm=webp&fit=fill"
+                            alt="" class="img2">
+                    </a>
+                    <section class="text2">GOLD EDITION</section>
+                </section>
+                <section class="secimg3">
+                    <a href="">
+                        <img src="https://images.ctfassets.net/wtodlh47qxpt/7zQ4a4xD9BW9Qyl03WlTqR/bbcea04b544b8700ea7fe7834d85feb7/KFC-Box-Meals.jpg?fm=webp&fit=fill"
+                            alt="" class="img3">
+                    </a>
+                    <section class="text3">BOX MEALS</section>
+                </section>
+            </main>
+
+            <main class="smallimg2">
+                <section class="secimg4">
+                    <a href="">
+                        <img src="https://images.ctfassets.net/wtodlh47qxpt/5iYMlSgO8gr09Rjbn185qs/8f330ee5eb94ba4eff4f4552e361218d/KFC-Variety-Bucket.jpg?fm=webp&fit=fill"
+                            alt="" class="img4">
+                    </a>
+                    <section class="text4">VARIETY BUCKETS</section>
+                </section>
+                <section class="secimg5">
+                    <a href="">
+                        <img src="https://images.ctfassets.net/wtodlh47qxpt/169o6qKazOgakFLMKkHUGY/d9d657af816a140bdaf3f5a7d64e3ef7/KFC-Veg.jpg?fm=webp&fit=fill"
+                            alt="" class="img5">
+                    </a>
+                    <section class="text5">VEG</section>
+                </section>
+            </main>
+        </div>
+    </div>
+    <!-- end, big pic and four small pics -->
+
+    <!-- start, 5 pics and one big pic -->
+    <div class="div3">
+        <section class="secimg6">
+            <a href="">
+                <img src="https://images.ctfassets.net/wtodlh47qxpt/2A4wJjZ8ZvCyj7RSxI3iTk/f403b8ceb2f120bf7ef36d5a913ddf6f/KFC-White-Chicken-Bucket.jpg?fm=webp&fit=fill"
+                    alt="" class="img6">
+            </a>
+            <section class="text6">CHICKEN BUCKETS</section>
+        </section>
+        <section class="secimg7">
+            <a href="">
+                <img src="https://images.ctfassets.net/wtodlh47qxpt/3NdeHBtjjYPHMAoOTpEZ0w/d6c6fadd15bcfa8f6bc969aa02207f0c/KFC-Burger.jpg?fm=webp&fit=fill"
+                    alt="" class="img7">
+            </a>
+            <section class="text7">BURGERS</section>
+        </section>
+        <section class="secimg8">
+            <a href="">
+                <img src="https://images.ctfassets.net/wtodlh47qxpt/5VQAImh8fghx8cYtmjRBxu/050c6b65545546ecca314321a5dddc15/CAT89?fm=webp&fit=fill"
+                    alt="" class="img8">
+            </a>
+            <section class="text8">SNACKS</section>
+        </section>
+        <section class="secimg9">
+            <a href="">
+                <img src="https://images.ctfassets.net/wtodlh47qxpt/7tEmaFwdTOKmVNf724nD21/cb386eac4c508bce817d3daa22a1d3b6/KFC-rice-bowl.jpg?fm=webp&fit=fill"
+                    alt="" class="img9">
+            </a>
+            <section class="text9">RICE BOWLZ</section>
+        </section>
+    </div>
+    <div class="div4">
+        <section class="secimg10">
+            <a href="">
+                <img src="https://images.ctfassets.net/wtodlh47qxpt/1cS5c1DDcmYuwT0g2edC3f/48712d8b753b8cb6c6abd662398fec70/KFC-Beverages.jpg?fm=webp&fit=fill"
+                    alt="" class="img10">
+            </a>
+            <section class="text10">BEVERAGE & DESSERTS</section>
+        </section>
+        <section class="secimg11">
+            <a href="">
+                <img src="https://online.kfc.co.in/static/media/Finger_lickInDesk.a7d05386.svg" alt="" class="img11">
+            </a>
+        </section>
+    </div>
+    <!-- end, 5 pics and one big pic -->
+
+    <!-- start, coupons -->
+    <h1 class="save-text">SAVE MORE AS YOU ORDER</h1>
+    <div class="div5">
+        <main class="secimg12">
+            <a href="">
+                <img src="https://orderserv-kfc-assets.yum.com/15895bb59f7b4bb588ee933f8cd5344a/images/offers/xl/CHKZINGER.jpg?ver=75.87"
+                    alt="" class="img12">
+            </a>
+            <section class="coupon-box1-text1">
+                <h2>FREE CLASSIC ZINGER</h2>
+            </section>
+            <section class="coupon-box1-text2">
+                <p>Min. Order Value 499</p>
+            </section>
+            <section><a href="" class="coupon-box1-text3">View Details</a></section>
+            <section class="coupon-box1-sec1">
+                <a href="">
+                    <button class="coupon-box1-button1">Apply Offer</button>
+                </a>
+            </section>
+        </main>
+
+        <main class="secimg13">
+            <a href="">
+                <img src="https://orderserv-kfc-assets.yum.com/15895bb59f7b4bb588ee933f8cd5344a/images/offers/xl/ADDCHK99.jpg?ver=75.87"
+                    alt="" class="img13">
+            </a>
+            <section class="coupon-box2-text1">
+                <h2>2 PC HOT & CRISPY CHICKEN @ RS 99</h2>
+            </section>
+            <section class="coupon-box2-text2">
+                <p>Min. Order Value 499</p>
+            </section>
+            <section><a href="" class="coupon-box1-text3">View Details</a></section>
+            <section class="coupon-box2-sec1">
+                <a href="">
+                    <button class="coupon-box1-button1">Apply Offer</button>
+                </a>
+            </section>
+        </main>
+
+        <main class="secimg14">
+            <a href="">
+                <img src="https://orderserv-kfc-assets.yum.com/15895bb59f7b4bb588ee933f8cd5344a/images/offers/xl/BIGSAVE.jpg?ver=75.87"
+                    alt="" class="img14">
+            </a>
+            <section class="coupon-box3-text1">
+                <h2>UPTO RS 100 OFF</h2>
+            </section>
+            <section class="coupon-box3-text2">
+                <p>Min. Order Value 699</p>
+            </section>
+            <section><a href="" class="coupon-box3-text3">View Details</a></section>
+            <section class="coupon-box3-sec1">
+                <a href="">
+                    <button class="coupon-box3-button1">Apply Offer</button>
+                </a>
+            </section>
+        </main>
+
+        <main class="secimg15">
+            <a href="">
+                <img src="https://orderserv-kfc-assets.yum.com/15895bb59f7b4bb588ee933f8cd5344a/images/offers/xl/PHP75.jpg?ver=75.87"
+                    alt="" class="img15">
+            </a>
+            <section class="coupon-box4-text1">
+                <h2>RS 75 OFF</h2>
+            </section>
+            <section class="coupon-box4-text2">
+                <p>Min. Order Value 599</p>
+            </section>
+            <section><a href="" class="coupon-box4-text3">View Details</a></section>
+            <section class="coupon-box4-sec1">
+                <a href="">
+                    <button class="coupon-box4-button1">Apply Offer</button>
+                </a>
+            </section>
+        </main>
+
+        <main class="secimg16">
+            <a href="">
+                <img src="https://orderserv-kfc-assets.yum.com/15895bb59f7b4bb588ee933f8cd5344a/images/offers/xl/VEGZINGER.jpg?ver=75.87"
+                    alt="" class="img16">
+            </a>
+            <section class="coupon-box5-text1">
+                <h2>FREE VEG ZINGER</h2>
+            </section>
+            <section class="coupon-box5-text2">
+                <p>Min. Order Value 499</p>
+            </section>
+            <section><a href="" class="coupon-box5-text3">View Details</a></section>
+            <section class="coupon-box5-sec1">
+                <a href="">
+                    <button class="coupon-box5-button1">Apply Offer</button>
+                </a>
+            </section>
+        </main>
+
+        <main class="secimg17">
+            <a href="">
+                <img src="https://orderserv-kfc-assets.yum.com/15895bb59f7b4bb588ee933f8cd5344a/images/offers/xl/FREEROLL.jpg?ver=75.87"
+                    alt="" class="img17">
+            </a>
+            <section class="coupon-box6-text1">
+                <h2>FREE DOUBLE CHICKEN ROLL</h2>
+            </section>
+            <section class="coupon-box6-text2">
+                <p>Min. Order Value 999</p>
+            </section>
+            <section><a href="" class="coupon-box6-text3">View Details</a></section>
+            <section class="coupon-box6-sec1">
+                <a href="">
+                    <button class="coupon-box6-button1">Apply Offer</button>
+                </a>
+            </section>
+        </main>
+
+        <main class="secimg18">
+            <a href="">
+                <img src="https://orderserv-kfc-assets.yum.com/15895bb59f7b4bb588ee933f8cd5344a/images/offers/xl/FREESTRIPS.jpg?ver=75.87"
+                    alt="" class="img18">
+            </a>
+            <section class="coupon-box7-text1">
+                <h2>FREE STRIPS (3PC)</h2>
+            </section>
+            <section class="coupon-box7-text2">
+                <p>Min. Order Value 399</p>
+            </section>
+            <section><a href="" class="coupon-box7-text3">View Details</a></section>
+            <section class="coupon-box7-sec1">
+                <a href="">
+                    <button class="coupon-box7-button1">Apply Offer</button>
+                </a>
+            </section>
+        </main>
+
+        <main class="secimg19">
+            <a href="">
+                <img src="https://orderserv-kfc-assets.yum.com/15895bb59f7b4bb588ee933f8cd5344a/images/offers/xl/FREERPC.jpg?ver=75.87"
+                    alt="" class="img19">
+            </a>
+            <section class="coupon-box8-text1">
+                <h2>FREE POPCORN (REG)</h2>
+            </section>
+            <section class="coupon-box8-text2">
+                <p>Min. Order Value 399</p>
+            </section>
+            <section><a href="" class="coupon-box8-text3">View Details</a></section>
+            <section class="coupon-box8-sec1">
+                <a href="">
+                    <button class="coupon-box8-button1">Apply Offer</button>
+                </a>
+            </section>
+        </main>
+
+        <main class="secimg20">
+            <a href="">
+                <img src="https://orderserv-kfc-assets.yum.com/15895bb59f7b4bb588ee933f8cd5344a/images/items/no-image.jpg"
+                    alt="" class="img20">
+            </a>
+            <section class="coupon-box9-text1">
+                <h2>100% OFF</h2>
+            </section>
+            <section class="coupon-box9-text2">
+                <p>100% on select products</p>
+            </section>
+            <section><a href="" class="coupon-box9-text3">View Details</a></section>
+            <section class="coupon-box9-sec1">
+                <a href="">
+                    <button class="coupon-box9-button1">Apply Offer</button>
+                </a>
+            </section>
+        </main>
+
+        <main class="secimg21">
+            <a href="">
+                <img src="https://orderserv-kfc-assets.yum.com/15895bb59f7b4bb588ee933f8cd5344a/images/items/no-image.jpg"
+                    alt="" class="img21">
+            </a>
+            <section class="coupon-box10-text1">
+                <h2>UP TO 200 OFF</h2>
+            </section>
+            <section class="coupon-box10-text2">
+                <p>Up to 200 off</p>
+            </section>
+            <section><a href="" class="coupon-box10-text3">View Details</a></section>
+            <section class="coupon-box10-sec1">
+                <a href="">
+                    <button class="coupon-box10-button1">Apply Offer</button>
+                </a>
+            </section>
+        </main>
+
+        <main class="secimg22">
+            <a href="">
+                <img src="https://orderserv-kfc-assets.yum.com/15895bb59f7b4bb588ee933f8cd5344a/images/offers/xl/KFC50B.jpg?ver=76.03"
+                    alt="" class="img22">
+            </a>
+            <section class="coupon-box11-text1">
+                <h2>DELIVERY COUPON</h2>
+            </section>
+            <section class="coupon-box11-text2">
+                <p>UPTO 100 off</p>
+            </section>
+            <section><a href="" class="coupon-box11-text3">View Details</a></section>
+            <section class="coupon-box11-sec1">
+                <a href="">
+                    <button class="coupon-box11-button1">Apply Offer</button>
+                </a>
+            </section>
+        </main>
+
+        <main class="secimg23">
+            <a href="">
+                <img src="https://orderserv-kfc-assets.yum.com/15895bb59f7b4bb588ee933f8cd5344a/images/offers/xl/KFC50B.jpg?ver=76.03"
+                    alt="" class="img23">
+            </a>
+            <section class="coupon-box12-text1">
+                <h2>50% OFF ON DELIVERY</h2>
+            </section>
+            <section class="coupon-box12-text2">
+                <p>Min Order Value 250</p>
+            </section>
+            <section><a href="" class="coupon-box12-text3">View Details</a></section>
+            <section class="coupon-box12-sec1">
+                <a href="">
+                    <button class="coupon-box12-button1">Apply Offer</button>
+                </a>
+            </section>
+        </main>
+
+        <main class="secimg24">
+            <a href="">
+                <img src="https://orderserv-kfc-assets.yum.com/15895bb59f7b4bb588ee933f8cd5344a/images/items/no-image.jpg"
+                    alt="" class="img24">
+            </a>
+            <section class="coupon-box13-text1">
+                <h2>GET FLAT RS.10 OFF</h2>
+            </section>
+            <section class="coupon-box13-text2">
+                <p>Get flat Rs.10 off</p>
+            </section>
+            <section><a href="" class="coupon-box13-text3">View Details</a></section>
+            <section class="coupon-box13-sec1">
+                <a href="">
+                    <button class="coupon-box13-button1">Apply Offer</button>
+                </a>
+            </section>
+        </main>
+    </div>
+    <!-- end, coupons -->
+
+    <!-- start, footer -->
+    <div class="footer">
+        <main class="subfooter">
+            <img src="https://images.ctfassets.net/wtodlh47qxpt/25FSYFuEtGct8NSrtpKe6d/b602f6fe0bf294e6a6dff5d7648bf594/KFC_Logo.svg?h=120&w=120&fm=webp&fit=fill"
+                alt="" class="footerimg1">
+            <section class="footertext1">
+                <h4>Legal <br></h4>
+                <pre><a href="" class="a1">Terms and</a></pre>
+                <pre><a href="" class="a1">Conditions</a></pre>
+                <pre><a href="" class="a1">Privacy Center</a></pre>
+                <pre><a href="" class="a1">Disclaimer</a></pre>
+                <pre><a href="" class="a1">Caution Notice</a></pre>
+            </section>
+
+            <section class="footertext1">
+                <h4>KFC India <br></h4>
+                <pre><a href="" class="a1">About KFC</a></pre>
+                <pre><a href="" class="a1">KFC Care</a></pre>
+                <pre><a href="" class="a1">Careers</a></pre>
+                <pre><a href="" class="a1">Our Golden Past</a></pre>
+                <pre><a href="" class="a1">Responsible</a></pre>
+                <pre><a href="" class="a1">Disclosure</a></pre>
+            </section>
+
+            <section class="footertext1">
+                <h4>KFC Food <br></h4>
+                <pre><a href="" class="a1">Menu</a></pre>
+                <pre><a href="" class="a1">Order Lookup</a></pre>
+                <pre><a href="" class="a1">Gift Card</a></pre>
+                <pre><a href="" class="a1">Nutrition &</a></pre>
+                <pre><a href="" class="a1">Allergen</a></pre>
+            </section>
+
+            <section class="footertext1">
+                <h4>Support <br></h4>
+                <pre><a href="" class="a1">Get Help</a></pre>
+                <pre><a href="" class="a1">Contact Us</a></pre>
+                <pre><a href="" class="a1">KFC Feedback</a></pre>
+                <pre><a href="" class="a1">Privacy Center</a></pre>
+            </section>
+
+            <section>
+                <img src="https://images.ctfassets.net/wtodlh47qxpt/6qgKpWUOIsrIiazhk3cdmF/d60b4c20be69bab1f939bf33348b67e9/Find_KFC.svg?h=15&w=11&fm=webp&fit=fill"
+                    alt="" class="footerimg2">
+                <a href="" class="a2">Find A KFC</a>
+            </section>
+
+            <div class="footerimgs">
+                <section>
+                    <a href="">
+                        <img src="https://images.ctfassets.net/wtodlh47qxpt/6BdZsyjLn64c06uCIE73d1/fb530f5d5231533b049463f6c7e8a2b1/google_play.svg?h=90&w=266&fm=webp&fit=fill"
+                            alt="" class="footerimg3">
+                    </a>
+                </section>
+
+                <section>
+                    <a href="">
+                        <img src="https://images.ctfassets.net/wtodlh47qxpt/em3mcMuAdXWlgucSJiTbS/d3ae7e51ed101d829e459355e255c47f/apple.svg?h=90&w=266&fm=webp&fit=fill"
+                            alt="" class="footerimg4">
+                    </a>
+                </section>
+            </div>
+        </main>
+
+        <section class="icon1">
+            <a href="">
+                <img src="https://images.ctfassets.net/wtodlh47qxpt/4ZHyPA2EeaoP3aqtNDriBA/463462a9c27b0aa585e12b21ce3766e0/Social_Insta_White.svg?h=60&w=60&fm=webp&fit=fill" alt="" class="footericon1">
+            </a>
+        </section>
+
+        <section class="icon2">
+            <a href="">
+                <img src="https://images.ctfassets.net/wtodlh47qxpt/dKiu2meLcfz2DNwsg7nZw/7194830b1ba6f25b158a23d6b2c4752c/Social_Facebook_White.svg?h=60&w=60&fm=webp&fit=fill" alt="" class="footericon2">
+            </a>
+        </section>
+
+        <section class="icon3">
+            <a href="">
+                <img src="https://images.ctfassets.net/wtodlh47qxpt/78z9x0WwdkdXwGVK726EKX/6599ca34ec88e2a6f46d7d94ed85a8ad/Social_Twitter_White.svg?h=60&w=60&fm=webp&fit=fill" alt="" class="footericon2">
+            </a>
+        </section>
+
+        <p class="p1">Copyright © KFC Corporation 2025 All rights reserved build pwa-2504-0-9_53cdc423</p>
+
+    </div>
+    <!-- end, footer -->
+</body>
+
+</html>

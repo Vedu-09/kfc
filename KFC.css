@@ -1,0 +1,1126 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* start, kfc, sign in and cart */
+.div1 {
+    position: sticky;
+    top: 0px;
+    background-color: white;
+    border-bottom: solid 3px silver;
+    height: 150px;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.kfc {
+    font-style: italic;
+    font-size: 35px;
+    font-family: "Roboto Slab", serif;
+    width: 250px;
+    color: red;
+    font-weight: 900;
+    margin-left: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.Menu {
+    font-family: sans-serif;
+    font-style: normal;
+    font-size: medium;
+    color: black;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.Deals {
+    font-family: sans-serif;
+    font-style: normal;
+    font-size: medium;
+    color: black;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.signin {
+    font-family: sans-serif;
+    font-style: normal;
+    font-size: medium;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    margin-left: 1300px;
+    text-decoration: none;
+    position: absolute;
+    border-right: solid 1px silver;
+    padding-right: 25px;
+}
+
+.sign {
+    height: 25px;
+    width: 25px;
+    margin-left: 1250px;
+    position: absolute;
+}
+
+.cart {
+    height: 55px;
+    width: 55px;
+    position: absolute;
+    top: 45px;
+    right: 200px;
+}
+
+.div2 {
+    height: 80px;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bolder;
+    font-family: "BBH Bogle", sans-serif;
+    font-size: small;
+    gap: 20px;
+}
+
+.button {
+    background-color: red;
+    border-radius: 50px;
+    height: 50px;
+    width: 180px;
+    font-size: small;
+    color: white;
+    font-weight: 600;
+    border: none;
+}
+
+/* end, kfc, sign in and cart */
+
+/* start, big pic and four small pics */
+.imgs {
+    margin-left: 130px;
+    margin-top: 100px;
+    font-weight: bolder;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.browse-text {
+    font-family: "Oswald", sans-serif;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.secimg1 {
+    width: 722px;
+    height: 720px;
+    background-color: whitesmoke;
+}
+
+.img1 {
+    height: 540px;
+    width: 722px;
+}
+
+.text1 {
+    text-align: center;
+    padding: 20px 0;
+    font-size: x-large;
+    font-weight: bold;
+    margin-top: 55px;
+    font-family: "Outfit", sans-serif;
+}
+
+.col {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.smallimg1 {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.secimg2 {
+    width: 350px;
+    height: 350px;
+    background-color: whitesmoke;
+}
+
+.img2 {
+    height: 250px;
+    width: 350px;
+}
+
+.text2 {
+    text-align: center;
+    padding: 20px 0;
+    font-size: large;
+    font-weight: bold;
+    margin-top: 10px;
+    font-family: "Outfit", sans-serif;
+}
+
+.secimg3 {
+    width: 350px;
+    height: 350px;
+    background-color: whitesmoke;
+}
+
+.img3 {
+    height: 250px;
+    width: 350px;
+}
+
+.text3 {
+    text-align: center;
+    padding: 20px 0;
+    font-size: large;
+    font-weight: bold;
+    margin-top: 10px;
+    font-family: "Outfit", sans-serif;
+}
+
+.smallimg2 {
+    display: flex;
+    /* flex-direction: row; */
+    gap: 20px;
+}
+
+.secimg4 {
+    width: 350px;
+    height: 350px;
+    background-color: whitesmoke;
+}
+
+.img4 {
+    height: 250px;
+    width: 350px;
+}
+
+.text4 {
+    text-align: center;
+    padding: 20px 0;
+    font-size: large;
+    font-weight: bold;
+    margin-top: 10px;
+    font-family: "Outfit", sans-serif;
+}
+
+.secimg5 {
+    width: 350px;
+    height: 350px;
+    background-color: whitesmoke;
+}
+
+.img5 {
+    height: 250px;
+    width: 350px;
+}
+
+.text5 {
+    text-align: center;
+    padding: 20px 0;
+    font-size: large;
+    font-weight: bold;
+    margin-top: 10px;
+    font-family: "Outfit", sans-serif;
+}
+
+/* end, big pic and four small pics */
+
+/* start, 5 pics and one big pic */
+.div3 {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    margin-top: 20px;
+    margin-left: 130px;
+}
+
+.secimg6 {
+    width: 350px;
+    height: 350px;
+    background-color: whitesmoke;
+}
+
+.img6 {
+    height: 250px;
+    width: 350px;
+}
+
+.text6 {
+    text-align: center;
+    padding: 20px 0;
+    font-size: large;
+    font-weight: bold;
+    margin-top: 10px;
+    font-family: "Outfit", sans-serif;
+}
+
+.secimg7 {
+    width: 350px;
+    height: 350px;
+    background-color: whitesmoke;
+}
+
+.img7 {
+    height: 250px;
+    width: 350px;
+}
+
+.text7 {
+    text-align: center;
+    padding: 20px 0;
+    font-size: large;
+    font-weight: bold;
+    margin-top: 10px;
+    font-family: "Outfit", sans-serif;
+}
+
+.secimg8 {
+    width: 350px;
+    height: 350px;
+    background-color: whitesmoke;
+}
+
+.img8 {
+    height: 250px;
+    width: 350px;
+}
+
+.text8 {
+    text-align: center;
+    padding: 20px 0;
+    font-size: large;
+    font-weight: bold;
+    margin-top: 10px;
+    font-family: "Outfit", sans-serif;
+}
+
+.secimg9 {
+    width: 350px;
+    height: 350px;
+    background-color: whitesmoke;
+}
+
+.img9 {
+    height: 250px;
+    width: 350px;
+}
+
+.text9 {
+    text-align: center;
+    padding: 20px 0;
+    font-size: large;
+    font-weight: bold;
+    margin-top: 10px;
+    font-family: "Outfit", sans-serif;
+}
+
+.div4 {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    margin-top: 20px;
+    margin-left: 130px;
+}
+
+.secimg10 {
+    width: 350px;
+    height: 350px;
+    background-color: whitesmoke;
+}
+
+.img10 {
+    height: 250px;
+    width: 350px;
+}
+
+.text10 {
+    text-align: center;
+    padding: 20px 0;
+    font-size: large;
+    font-weight: bold;
+    margin-top: 10px;
+    font-family: "Outfit", sans-serif;
+}
+
+.secimg11 {
+    height: 350px;
+    width: 1090px;
+}
+
+.img11 {
+    height: 355px;
+}
+
+/* end, 5 pics and one big pic */
+
+/* start, coupons */
+.save-text {
+    font-family: "Oswald", sans-serif;
+    width: 100%;
+    margin-top: 100px;
+    margin-left: 130px;
+}
+
+.div5 {
+    margin-left: 130px;
+    height: 550px;
+    width: 1475px;
+    overflow: scroll;
+    display: flex;
+    flex-direction: row;
+}
+
+.secimg12 {
+    width: 380px;
+    height: 550px;
+    background-color: whitesmoke;
+}
+
+.img12 {
+    height: 280px;
+    width: 380px;
+}
+
+.coupon-box1-text1 {
+    display: flex;
+    justify-content: center;
+    font-family: "BBH Bogle", sans-serif;
+}
+
+.coupon-box1-text2 {
+    display: flex;
+    justify-content: center;
+    font-family: "Google Sans", sans-serif;
+}
+
+.coupon-box1-text3 {
+    display: flex;
+    justify-content: center;
+    color: black;
+    margin: 30px;
+    font-family: sans-serif;
+}
+
+.coupon-box1-sec1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.coupon-box1-button1 {
+    background-color: black;
+    border-radius: 50px;
+    height: 50px;
+    width: 200px;
+    font-size: small;
+    color: white;
+    font-weight: 600;
+}
+
+.secimg13 {
+    width: 380px;
+    height: 550px;
+    background-color: whitesmoke;
+    margin-left: 20px;
+}
+
+.img13 {
+    height: 280px;
+    width: 380px;
+}
+
+.coupon-box2-text1 {
+    display: flex;
+    justify-content: center;
+    font-family: "BBH Bogle", sans-serif;
+}
+
+.coupon-box2-text2 {
+    display: flex;
+    justify-content: center;
+    font-family: "Google Sans", sans-serif;
+}
+
+.coupon-box2-text3 {
+    display: flex;
+    justify-content: center;
+    color: black;
+    margin: 30px;
+    font-family: sans-serif;
+}
+
+.coupon-box2-sec1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.coupon-box2-button1 {
+    background-color: black;
+    border-radius: 50px;
+    height: 50px;
+    width: 200px;
+    font-size: small;
+    color: white;
+    font-weight: 600;
+}
+
+.secimg14 {
+    width: 380px;
+    height: 550px;
+    background-color: whitesmoke;
+    margin-left: 20px;
+}
+
+.img14 {
+    height: 280px;
+    width: 380px;
+}
+
+.coupon-box3-text1 {
+    display: flex;
+    justify-content: center;
+    font-family: "BBH Bogle", sans-serif;
+}
+
+.coupon-box3-text2 {
+    display: flex;
+    justify-content: center;
+    font-family: "Google Sans", sans-serif;
+}
+
+.coupon-box3-text3 {
+    display: flex;
+    justify-content: center;
+    color: black;
+    margin: 30px;
+    font-family: sans-serif;
+}
+
+.coupon-box3-sec1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.coupon-box3-button1 {
+    background-color: black;
+    border-radius: 50px;
+    height: 50px;
+    width: 200px;
+    font-size: small;
+    color: white;
+    font-weight: 600;
+}
+
+.secimg15 {
+    width: 380px;
+    height: 550px;
+    background-color: whitesmoke;
+    margin-left: 20px;
+}
+
+.img15 {
+    height: 280px;
+    width: 380px;
+}
+
+.coupon-box4-text1 {
+    display: flex;
+    justify-content: center;
+    font-family: "BBH Bogle", sans-serif;
+}
+
+.coupon-box4-text2 {
+    display: flex;
+    justify-content: center;
+    font-family: "Google Sans", sans-serif;
+}
+
+.coupon-box4-text3 {
+    display: flex;
+    justify-content: center;
+    color: black;
+    margin: 30px;
+    font-family: sans-serif;
+}
+
+.coupon-box4-sec1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.coupon-box4-button1 {
+    background-color: black;
+    border-radius: 50px;
+    height: 50px;
+    width: 200px;
+    font-size: small;
+    color: white;
+    font-weight: 600;
+}
+
+.secimg16 {
+    width: 380px;
+    height: 550px;
+    background-color: whitesmoke;
+    margin-left: 20px;
+}
+
+.img16 {
+    height: 280px;
+    width: 380px;
+}
+
+.coupon-box5-text1 {
+    display: flex;
+    justify-content: center;
+    font-family: "BBH Bogle", sans-serif;
+}
+
+.coupon-box5-text2 {
+    display: flex;
+    justify-content: center;
+    font-family: "Google Sans", sans-serif;
+}
+
+.coupon-box5-text3 {
+    display: flex;
+    justify-content: center;
+    color: black;
+    margin: 30px;
+    font-family: sans-serif;
+}
+
+.coupon-box5-sec1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.coupon-box5-button1 {
+    background-color: black;
+    border-radius: 50px;
+    height: 50px;
+    width: 200px;
+    font-size: small;
+    color: white;
+    font-weight: 600;
+}
+
+.secimg17 {
+    width: 380px;
+    height: 550px;
+    background-color: whitesmoke;
+    margin-left: 20px;
+}
+
+.img17 {
+    height: 280px;
+    width: 380px;
+}
+
+.coupon-box6-text1 {
+    display: flex;
+    justify-content: center;
+    font-family: "BBH Bogle", sans-serif;
+}
+
+.coupon-box6-text2 {
+    display: flex;
+    justify-content: center;
+    font-family: "Google Sans", sans-serif;
+}
+
+.coupon-box6-text3 {
+    display: flex;
+    justify-content: center;
+    color: black;
+    margin: 30px;
+    font-family: sans-serif;
+}
+
+.coupon-box6-sec1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.coupon-box6-button1 {
+    background-color: black;
+    border-radius: 50px;
+    height: 50px;
+    width: 200px;
+    font-size: small;
+    color: white;
+    font-weight: 600;
+}
+
+.secimg18 {
+    width: 380px;
+    height: 550px;
+    background-color: whitesmoke;
+    margin-left: 20px;
+}
+
+.img18 {
+    height: 280px;
+    width: 380px;
+}
+
+.coupon-box7-text1 {
+    display: flex;
+    justify-content: center;
+    font-family: "BBH Bogle", sans-serif;
+}
+
+.coupon-box7-text2 {
+    display: flex;
+    justify-content: center;
+    font-family: "Google Sans", sans-serif;
+}
+
+.coupon-box7-text3 {
+    display: flex;
+    justify-content: center;
+    color: black;
+    margin: 30px;
+    font-family: sans-serif;
+}
+
+.coupon-box7-sec1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.coupon-box7-button1 {
+    background-color: black;
+    border-radius: 50px;
+    height: 50px;
+    width: 200px;
+    font-size: small;
+    color: white;
+    font-weight: 600;
+}
+
+.secimg19 {
+    width: 380px;
+    height: 550px;
+    background-color: whitesmoke;
+    margin-left: 20px;
+}
+
+.img19 {
+    height: 280px;
+    width: 380px;
+}
+
+.coupon-box8-text1 {
+    display: flex;
+    justify-content: center;
+    font-family: "BBH Bogle", sans-serif;
+}
+
+.coupon-box8-text2 {
+    display: flex;
+    justify-content: center;
+    font-family: "Google Sans", sans-serif;
+}
+
+.coupon-box8-text3 {
+    display: flex;
+    justify-content: center;
+    color: black;
+    margin: 30px;
+    font-family: sans-serif;
+}
+
+.coupon-box8-sec1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.coupon-box8-button1 {
+    background-color: black;
+    border-radius: 50px;
+    height: 50px;
+    width: 200px;
+    font-size: small;
+    color: white;
+    font-weight: 600;
+}
+
+.secimg20 {
+    width: 380px;
+    height: 550px;
+    background-color: whitesmoke;
+    margin-left: 20px;
+}
+
+.img20 {
+    height: 280px;
+    width: 380px;
+}
+
+.coupon-box9-text1 {
+    display: flex;
+    justify-content: center;
+    font-family: "BBH Bogle", sans-serif;
+}
+
+.coupon-box9-text2 {
+    display: flex;
+    justify-content: center;
+    font-family: "Google Sans", sans-serif;
+}
+
+.coupon-box9-text3 {
+    display: flex;
+    justify-content: center;
+    color: black;
+    margin: 30px;
+    font-family: sans-serif;
+}
+
+.coupon-box9-sec1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.coupon-box9-button1 {
+    background-color: black;
+    border-radius: 50px;
+    height: 50px;
+    width: 200px;
+    font-size: small;
+    color: white;
+    font-weight: 600;
+}
+
+.secimg21 {
+    width: 380px;
+    height: 550px;
+    background-color: whitesmoke;
+    margin-left: 20px;
+}
+
+.img21 {
+    height: 280px;
+    width: 380px;
+}
+
+.coupon-box10-text1 {
+    display: flex;
+    justify-content: center;
+    font-family: "BBH Bogle", sans-serif;
+}
+
+.coupon-box10-text2 {
+    display: flex;
+    justify-content: center;
+    font-family: "Google Sans", sans-serif;
+}
+
+.coupon-box10-text3 {
+    display: flex;
+    justify-content: center;
+    color: black;
+    margin: 30px;
+    font-family: sans-serif;
+}
+
+.coupon-box10-sec1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.coupon-box10-button1 {
+    background-color: black;
+    border-radius: 50px;
+    height: 50px;
+    width: 200px;
+    font-size: small;
+    color: white;
+    font-weight: 600;
+}
+
+.secimg22 {
+    width: 380px;
+    height: 550px;
+    background-color: whitesmoke;
+    margin-left: 20px;
+}
+
+.img22 {
+    height: 280px;
+    width: 380px;
+}
+
+.coupon-box11-text1 {
+    display: flex;
+    justify-content: center;
+    font-family: "BBH Bogle", sans-serif;
+}
+
+.coupon-box11-text2 {
+    display: flex;
+    justify-content: center;
+    font-family: "Google Sans", sans-serif;
+}
+
+.coupon-box11-text3 {
+    display: flex;
+    justify-content: center;
+    color: black;
+    margin: 30px;
+    font-family: sans-serif;
+}
+
+.coupon-box11-sec1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.coupon-box11-button1 {
+    background-color: black;
+    border-radius: 50px;
+    height: 50px;
+    width: 200px;
+    font-size: small;
+    color: white;
+    font-weight: 600;
+}
+
+.secimg23 {
+    width: 380px;
+    height: 550px;
+    background-color: whitesmoke;
+    margin-left: 20px;
+}
+
+.img23 {
+    height: 280px;
+    width: 380px;
+}
+
+.coupon-box12-text1 {
+    display: flex;
+    justify-content: center;
+    font-family: "BBH Bogle", sans-serif;
+}
+
+.coupon-box12-text2 {
+    display: flex;
+    justify-content: center;
+    font-family: "Google Sans", sans-serif;
+}
+
+.coupon-box12-text3 {
+    display: flex;
+    justify-content: center;
+    color: black;
+    margin: 30px;
+    font-family: sans-serif;
+}
+
+.coupon-box12-sec1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.coupon-box12-button1 {
+    background-color: black;
+    border-radius: 50px;
+    height: 50px;
+    width: 200px;
+    font-size: small;
+    color: white;
+    font-weight: 600;
+}
+
+.secimg24 {
+    width: 380px;
+    height: 550px;
+    background-color: whitesmoke;
+    margin-left: 20px;
+}
+
+.img24 {
+    height: 280px;
+    width: 380px;
+}
+
+.coupon-box13-text1 {
+    display: flex;
+    justify-content: center;
+    font-family: "BBH Bogle", sans-serif;
+}
+
+.coupon-box13-text2 {
+    display: flex;
+    justify-content: center;
+    font-family: "Google Sans", sans-serif;
+}
+
+.coupon-box13-text3 {
+    display: flex;
+    justify-content: center;
+    color: black;
+    margin: 30px;
+    font-family: sans-serif;
+}
+
+.coupon-box13-sec1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.coupon-box13-button1 {
+    background-color: black;
+    border-radius: 50px;
+    height: 50px;
+    width: 200px;
+    font-size: small;
+    color: white;
+    font-weight: 600;
+}
+
+/* end, coupons */
+.footer {
+    margin-top: 100px;
+    background-color: rgba(0, 0, 0, 0.869);
+    width: 100%;
+    height: 550px;
+}
+
+.subfooter {
+    display: flex;
+    flex-direction: row;
+}
+
+.footerimg1 {
+    height: 70px;
+    width: 70px;
+    margin-top: 130px;
+    margin-left: 200px;
+}
+
+.footertext1 {
+    color: white;
+    font-family: sans-serif;
+    margin-top: 110px;
+    margin-left: 100px;
+}
+
+.a1 {
+    color: rgba(255, 255, 255, 0.839);
+    text-decoration: none;
+    font-family: sans-serif;
+}
+
+.a2 {
+    color: white;
+    font-family: sans-serif;
+}
+
+.footerimg2 {
+    margin-top: 130px;
+    margin-left: 100px;
+    margin-right: 5px;
+    width: 12px;
+    height: 16px;
+}
+
+.footerimgs {
+    display: flex;
+    flex-direction: column;
+}
+
+.footerimg3 {
+    margin-top: 130px;
+    margin-left: 100px;
+    margin-right: 5px;
+    width: 155px;
+    height: 55px;
+}
+
+.footerimg4 {
+    margin-top: 20px;
+    margin-left: 100px;
+    margin-right: 5px;
+    width: 155px;
+    height: 55px;
+}
+
+.p1 {
+    color: rgba(255, 255, 255, 0.727);
+    font-size: small;
+    margin-left: 35%;
+    margin-top: 130px;
+    font-family: sans-serif;
+}
+
+.icon1 {
+    position: absolute;
+    left: 1355px;
+    margin-top: 125px;
+}
+
+.icon2 {
+    position: absolute;
+    left: 1400px;
+    margin-top: 125px;
+}
+
+.icon3 {
+    position: absolute;
+    left: 1445px;
+    margin-top: 125px;
+}
+
+.footericon1 {
+    height: 35px;
+    width: 35px;
+}
+
+.footericon2 {
+    height: 35px;
+    width: 35px;
+}
+
+.footericon3 {
+    height: 35px;
+    width: 35px;
+}
